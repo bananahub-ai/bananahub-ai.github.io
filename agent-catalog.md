@@ -1,6 +1,6 @@
 # BananaHub Agent Catalog
 
-Generated: 2026-12-05T15:09:58.779Z
+Generated: 2026-12-06T15:10:48.193Z
 
 BananaHub is the installable template network for BananaHub Skill.
 Use `catalog.json` for structured access. This markdown file is a readable digest of the merged catalog.
