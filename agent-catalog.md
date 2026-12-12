@@ -1,6 +1,6 @@
 # BananaHub Agent Catalog
 
-Generated: 2026-12-11T22:48:57.196Z
+Generated: 2026-12-12T21:30:33.791Z
 
 BananaHub is the installable template network for BananaHub Skill.
 Use `catalog.json` for structured access. This markdown file is a readable digest of the merged catalog.
@@ -58,10 +58,10 @@ Use `catalog.json` for structured access. This markdown file is a readable diges
 - Preview Image: https://raw.githubusercontent.com/bananahub-ai/templates/main/article-illustration-workflow/samples/sample-3-pro-01.png
 
 ### article-one-page-summary
-- Title: Article One-Page Visual Summary / 文章一图流解读
+- Title: 文章一图流解读
 - Type: workflow
-- Profile: diagram
-- Difficulty: intermediate
+- Profile: general
+- Difficulty: beginner
 - Source Layer: curated
 - Distribution: bundled
 - License: CC-BY-4.0
@@ -69,12 +69,11 @@ Use `catalog.json` for structured access. This markdown file is a readable diges
 - Featured: no
 - Pinned: no
 - Tags: 文章解读, 一图流, 长文总结, 知识卡片, article, summary, infographic, one-pager
-- Description: Turn an article, memo, transcript, or long note into one accurate visual summary. The workflow protects facts first, then compresses the message into a readable one-page infographic.
+- Description: 1. 从{{article}}提取文章的结论、证据和必要限定。缺失原文时索取材料。 2. 依据{{audience}}整理标题和短文案，明确数字、单位和引语来源。 3. 用下方提示生成，按原文复核。需要逐字准确时将正文单独排版。
 - Primary Action: use
 - Primary Command: `/bananahub use article-one-page-summary`
 - Usage Stats: https://worker.bananahub.ai/api/usage-stats?repo=bananahub-ai%2Fbananahub-skill&template_id=article-one-page-summary
 - Template Source: https://github.com/bananahub-ai/bananahub-skill/tree/main/references/templates/article-one-page-summary
-- Preview Image: https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/article-one-page-summary/samples/sample-gpt-image-2-01.png
 
 ### asset-style-consistency-pack
 - Title: Local Asset Style Consistency Workflow / 本地素材风格统一工作流
@@ -97,9 +96,9 @@ Use `catalog.json` for structured access. This markdown file is a readable diges
 - Preview Image: https://raw.githubusercontent.com/bananahub-ai/templates/main/asset-style-consistency-pack/samples/sample-3-pro-01.png
 
 ### background-replace-edit
-- Title: Background Replacement Edit / 背景替换编辑
+- Title: 背景替换编辑
 - Type: prompt
-- Profile: photo
+- Profile: general
 - Difficulty: beginner
 - Source Layer: curated
 - Distribution: bundled
@@ -108,12 +107,11 @@ Use `catalog.json` for structured access. This markdown file is a readable diges
 - Featured: no
 - Pinned: no
 - Tags: 背景替换, 图片编辑, 商品编辑, 人像编辑, background, edit, retouch
-- Description: 用于已有图片的背景替换。核心原则是主体、姿态、产品结构、文字和关键边缘尽量不动，只改变环境、光线和氛围。
+- Description: 只将图一中主体背后的场景换成{{new_background}}。保留主体的轮廓、姿态、颜色、文字和标志。让背景的透视、光向与接触阴影配合原图。
 - Primary Action: use
 - Primary Command: `/bananahub use background-replace-edit`
 - Usage Stats: https://worker.bananahub.ai/api/usage-stats?repo=bananahub-ai%2Fbananahub-skill&template_id=background-replace-edit
 - Template Source: https://github.com/bananahub-ai/bananahub-skill/tree/main/references/templates/background-replace-edit
-- Preview Image: https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/background-replace-edit/samples/sample-gpt-image-2-01.png
 
 ### clean-anime-wallpaper
 - Title: Clean Color-Mass Anime and Game Wallpaper / 清爽大色块动漫游戏壁纸
@@ -216,9 +214,9 @@ Use `catalog.json` for structured access. This markdown file is a readable diges
 - Preview Image: https://raw.githubusercontent.com/bananahub-ai/templates/main/github-repo-visual-kit/samples/sample-gpt-image-2-01.png
 
 ### info-diagram
-- Title: Practical Infographic One-Pager / 信息图一页卡
+- Title: 信息图一页卡
 - Type: prompt
-- Profile: diagram
+- Profile: general
 - Difficulty: beginner
 - Source Layer: curated
 - Distribution: bundled
@@ -227,12 +225,11 @@ Use `catalog.json` for structured access. This markdown file is a readable diges
 - Featured: no
 - Pinned: no
 - Tags: 信息图, 一页图, 流程图, 知识卡片, infographic, diagram, one-pager
-- Description: 生成稳定、实用的信息图一页卡。适合流程说明、概念拆解、对比图、时间线和教程摘要。目标不是炫技，而是让读者 10 秒内看懂结构。
+- Description: 把{{topic}}画成一张读者能一眼看懂的信息图。图上只写{{labels}}，关系与顺序遵循“{{relationships}}”。流程用箭头表示先后，对比项并排放置。
 - Primary Action: use
 - Primary Command: `/bananahub use info-diagram`
 - Usage Stats: https://worker.bananahub.ai/api/usage-stats?repo=bananahub-ai%2Fbananahub-skill&template_id=info-diagram
 - Template Source: https://github.com/bananahub-ai/bananahub-skill/tree/main/references/templates/info-diagram
-- Preview Image: https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/info-diagram/samples/sample-3.1-flash-01.png
 
 ### minimal-wallpaper
 - Title: Minimal Phone Wallpaper / 极简手机壁纸
@@ -255,9 +252,9 @@ Use `catalog.json` for structured access. This markdown file is a readable diges
 - Preview Image: https://raw.githubusercontent.com/bananahub-ai/templates/main/minimal-wallpaper/samples/sample-3.1-flash-01.png
 
 ### product-white-bg
-- Title: E-commerce Product Clean Shot / 电商白底产品图
+- Title: 电商白底产品图
 - Type: prompt
-- Profile: product
+- Profile: general
 - Difficulty: beginner
 - Source Layer: curated
 - Distribution: bundled
@@ -266,12 +263,11 @@ Use `catalog.json` for structured access. This markdown file is a readable diges
 - Featured: no
 - Pinned: no
 - Tags: 产品图, 电商, 白底, 商品主图, catalog, ecommerce, product
-- Description: 生成电商平台常用的白底产品图。重点是主体干净、材质可信、边缘完整、投影自然，适合主图、目录图、详情页首屏和内部选品物料。
+- Description: 在纯白背景上完整展示{{product}}。用柔和侧光表现材质，保留自然的接触阴影。若有原图，保持商品的角度、颜色、包装文字与标志。画面只出现商品本身。
 - Primary Action: use
 - Primary Command: `/bananahub use product-white-bg`
 - Usage Stats: https://worker.bananahub.ai/api/usage-stats?repo=bananahub-ai%2Fbananahub-skill&template_id=product-white-bg
 - Template Source: https://github.com/bananahub-ai/bananahub-skill/tree/main/references/templates/product-white-bg
-- Preview Image: https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/product-white-bg/samples/sample-3.1-flash-01.png
 
 ### readme-launch-visual
 - Title: README Launch Visual Workflow / README 启动视觉工作流
@@ -294,10 +290,10 @@ Use `catalog.json` for structured access. This markdown file is a readable diges
 - Preview Image: https://raw.githubusercontent.com/bananahub-ai/templates/main/readme-launch-visual/samples/sample-3-pro-01.png
 
 ### repo-explainer-diagram
-- Title: Repository Explainer Diagram / 代码库讲解图
+- Title: 代码库讲解图
 - Type: workflow
-- Profile: diagram
-- Difficulty: intermediate
+- Profile: general
+- Difficulty: beginner
 - Source Layer: curated
 - Distribution: bundled
 - License: CC-BY-4.0
@@ -305,12 +301,11 @@ Use `catalog.json` for structured access. This markdown file is a readable diges
 - Featured: no
 - Pinned: no
 - Tags: 代码库, 项目结构, 架构图, README, repo, codebase, architecture, explainer
-- Description: Turn real repository context into one clear visual: project map, architecture diagram, request flow, setup flow, or contributor onboarding card. Accuracy beats decoration.
+- Description: 1. 从仓库说明和入口代码提取{{goal}}的模块与调用方向。若只收到项目名，先取得源码或经确认的结构摘要。排除凭据、私有地址和无关实现。 2. 用已核实的模块名与关系构图。需要严格拓扑时优先使用图表代码或 SVG。 3. 检查图中每条边和标签的来源。用户接受后可按指定改动继续编辑。
 - Primary Action: use
 - Primary Command: `/bananahub use repo-explainer-diagram`
 - Usage Stats: https://worker.bananahub.ai/api/usage-stats?repo=bananahub-ai%2Fbananahub-skill&template_id=repo-explainer-diagram
 - Template Source: https://github.com/bananahub-ai/bananahub-skill/tree/main/references/templates/repo-explainer-diagram
-- Preview Image: https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/repo-explainer-diagram/samples/sample-3-pro-02.png
 
 ## Discovered Templates (2)
 

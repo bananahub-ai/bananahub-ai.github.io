@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "catalog_type": "curated",
-  "generated": "2026-12-11T22:48:57.196Z",
+  "generated": "2026-12-12T21:30:33.791Z",
   "site": {
     "url": "https://bananahub.ai/",
     "hub_api_base": "https://worker.bananahub.ai/api",
@@ -15,7 +15,7 @@
   },
   "summary": {
     "template_count": 15,
-    "profile_count": 8,
+    "profile_count": 7,
     "official_count": 15,
     "featured_count": 0,
     "pinned_count": 0,
@@ -55,7 +55,6 @@
     "illustration",
     "minimal",
     "photo",
-    "product",
     "sticker",
     "text-heavy"
   ],
@@ -372,11 +371,11 @@
       "id": "article-one-page-summary",
       "type": "workflow",
       "title": "文章一图流解读",
-      "title_en": "Article One-Page Visual Summary",
+      "title_en": "文章一图流解读",
       "author": "bananahub",
       "license": "CC-BY-4.0",
       "version": "1.0.0",
-      "profile": "diagram",
+      "profile": "general",
       "tags": [
         "文章解读",
         "一图流",
@@ -387,94 +386,20 @@
         "infographic",
         "one-pager"
       ],
-      "models": [
-        {
-          "name": "gemini-3-pro-image-preview",
-          "tested": false,
-          "quality": "best"
-        },
-        {
-          "name": "gemini-3.1-flash-image-preview",
-          "tested": false,
-          "quality": "good"
-        },
-        {
-          "name": "gpt-image-2",
-          "tested": true,
-          "quality": "best"
-        }
-      ],
-      "providers": [
-        {
-          "id": "google-ai-studio",
-          "family": "gemini-image",
-          "models": [
-            {
-              "id": "gemini-3-pro-image-preview",
-              "aliases": [
-                "nano-banana-pro"
-              ],
-              "quality": "best",
-              "prompt_variant": "gemini"
-            },
-            {
-              "id": "gemini-3.1-flash-image-preview",
-              "aliases": [
-                "nano-banana-2"
-              ],
-              "quality": "good",
-              "prompt_variant": "gemini"
-            }
-          ]
-        },
-        {
-          "id": "openai",
-          "family": "gpt-image",
-          "models": [
-            {
-              "id": "gpt-image-2",
-              "quality": "best",
-              "prompt_variant": "gpt-image"
-            },
-            {
-              "id": "gpt-image-1",
-              "quality": "ok",
-              "prompt_variant": "gpt-image"
-            }
-          ]
-        }
-      ],
-      "capabilities": {
-        "generation": true,
-        "edit": false,
-        "mask_edit": false
-      },
-      "prompt_variants": {
-        "default": "base",
-        "gemini": "prompt-gemini"
-      },
-      "recommended_provider": "openai",
-      "recommended_model": "gpt-image-2",
-      "model_priority": 0,
-      "schema_version": 2,
+      "models": [],
+      "providers": [],
+      "capabilities": {},
+      "prompt_variants": {},
+      "recommended_provider": "",
+      "recommended_model": "",
+      "model_priority": 99,
+      "schema_version": 1,
       "aspect": "4:3",
-      "difficulty": "intermediate",
-      "description": "Turn an article, memo, transcript, or long note into one accurate visual summary. The workflow protects facts first, then compresses the message into a readable one-page infographic.",
-      "samples": [
-        {
-          "file": "samples/sample-gpt-image-2-01.png",
-          "provider": "chatgpt-compatible",
-          "model": "gpt-image-2",
-          "prompt_variant": "gpt-image",
-          "prompt": "Design one article-summary infographic for busy readers. Title text: \\\"What Changes After AI Agents Join the Workflow\\\". Main message: \\\"Agents shift work from manual execution to review and orchestration\\\". Layout: one central takeaway plus exactly three supporting cards. The only supporting labels allowed are: \\\"Delegate\\\", \\\"Review\\\", \\\"Orchestrate\\\". Visual style: modern editorial information design, warm off-white background, dark ink text, banana-gold and teal accents, simple line icons. Do not add paragraphs, extra labels, fake numbers, invented claims, watermarks, or decorative filler. Keep all text large and legible.",
-          "aspect": "4:3",
-          "size": "",
-          "image": "https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/article-one-page-summary/samples/sample-gpt-image-2-01.png",
-          "page_url": "https://github.com/bananahub-ai/bananahub-skill/blob/main/references/templates/article-one-page-summary/samples/sample-gpt-image-2-01.png"
-        }
-      ],
-      "sample_image": "https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/article-one-page-summary/samples/sample-gpt-image-2-01.png",
-      "sample_image_page_url": "https://github.com/bananahub-ai/bananahub-skill/blob/main/references/templates/article-one-page-summary/samples/sample-gpt-image-2-01.png",
+      "difficulty": "beginner",
+      "description": "1. 从{{article}}提取文章的结论、证据和必要限定。缺失原文时索取材料。 2. 依据{{audience}}整理标题和短文案，明确数字、单位和引语来源。 3. 用下方提示生成，按原文复核。需要逐字准确时将正文单独排版。",
+      "samples": [],
+      "sample_image": "",
+      "sample_image_page_url": "",
       "repo": "bananahub-ai/bananahub-skill",
       "repo_url": "https://github.com/bananahub-ai/bananahub-skill",
       "branch": "main",
@@ -491,8 +416,8 @@
       "primary_cmd": "/bananahub use article-one-page-summary",
       "install_required": false,
       "usage_stats_url": "https://worker.bananahub.ai/api/usage-stats?repo=bananahub-ai%2Fbananahub-skill&template_id=article-one-page-summary",
-      "created": "2026-04-29",
-      "updated": "2026-05-16",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
       "pinned": false,
       "pinned_rank": null,
       "featured": false,
@@ -655,11 +580,11 @@
       "id": "background-replace-edit",
       "type": "prompt",
       "title": "背景替换编辑",
-      "title_en": "Background Replacement Edit",
+      "title_en": "背景替换编辑",
       "author": "bananahub",
       "license": "CC-BY-4.0",
       "version": "1.0.0",
-      "profile": "photo",
+      "profile": "general",
       "tags": [
         "背景替换",
         "图片编辑",
@@ -669,94 +594,20 @@
         "edit",
         "retouch"
       ],
-      "models": [
-        {
-          "name": "gemini-3-pro-image-preview",
-          "tested": false,
-          "quality": "best"
-        },
-        {
-          "name": "gemini-3.1-flash-image-preview",
-          "tested": false,
-          "quality": "good"
-        },
-        {
-          "name": "gpt-image-2",
-          "tested": true,
-          "quality": "best"
-        }
-      ],
-      "providers": [
-        {
-          "id": "google-ai-studio",
-          "family": "gemini-image",
-          "models": [
-            {
-              "id": "gemini-3-pro-image-preview",
-              "aliases": [
-                "nano-banana-pro"
-              ],
-              "quality": "best",
-              "prompt_variant": "gemini"
-            },
-            {
-              "id": "gemini-3.1-flash-image-preview",
-              "aliases": [
-                "nano-banana-2"
-              ],
-              "quality": "good",
-              "prompt_variant": "gemini"
-            }
-          ]
-        },
-        {
-          "id": "openai",
-          "family": "gpt-image",
-          "models": [
-            {
-              "id": "gpt-image-2",
-              "quality": "best",
-              "prompt_variant": "gpt-image"
-            },
-            {
-              "id": "gpt-image-1",
-              "quality": "ok",
-              "prompt_variant": "gpt-image"
-            }
-          ]
-        }
-      ],
-      "capabilities": {
-        "generation": false,
-        "edit": true,
-        "mask_edit": false
-      },
-      "prompt_variants": {
-        "default": "base",
-        "gemini": "prompt-gemini"
-      },
-      "recommended_provider": "openai",
-      "recommended_model": "gpt-image-2",
-      "model_priority": 0,
-      "schema_version": 2,
+      "models": [],
+      "providers": [],
+      "capabilities": {},
+      "prompt_variants": {},
+      "recommended_provider": "",
+      "recommended_model": "",
+      "model_priority": 99,
+      "schema_version": 1,
       "aspect": "source",
       "difficulty": "beginner",
-      "description": "用于已有图片的背景替换。核心原则是主体、姿态、产品结构、文字和关键边缘尽量不动，只改变环境、光线和氛围。",
-      "samples": [
-        {
-          "file": "samples/sample-gpt-image-2-01.png",
-          "provider": "chatgpt-compatible",
-          "model": "gpt-image-2",
-          "prompt_variant": "gpt-image",
-          "prompt": "Design one clean workflow sample board for a background replacement edit template. Title text: \\\"Background Replacement Edit\\\". The only additional text allowed is: \\\"Source\\\", \\\"Replace background\\\", \\\"Preserve subject\\\". Show a simple product photo card flowing into a new warm studio background while the product silhouette stays unchanged. Layout: 16:9 product-doc workflow board with three labeled cards and arrows. Visual style: clean ecommerce editing guide, warm off-white background, dark readable text, banana-gold and teal accents, realistic but simplified product illustration. Do not include API keys, real brand logos, fake UI screenshots, paragraphs, extra labels, watermarks, or clutter. Keep labels large and exactly spelled.",
-          "aspect": "16:9",
-          "size": "",
-          "image": "https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/background-replace-edit/samples/sample-gpt-image-2-01.png",
-          "page_url": "https://github.com/bananahub-ai/bananahub-skill/blob/main/references/templates/background-replace-edit/samples/sample-gpt-image-2-01.png"
-        }
-      ],
-      "sample_image": "https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/background-replace-edit/samples/sample-gpt-image-2-01.png",
-      "sample_image_page_url": "https://github.com/bananahub-ai/bananahub-skill/blob/main/references/templates/background-replace-edit/samples/sample-gpt-image-2-01.png",
+      "description": "只将图一中主体背后的场景换成{{new_background}}。保留主体的轮廓、姿态、颜色、文字和标志。让背景的透视、光向与接触阴影配合原图。",
+      "samples": [],
+      "sample_image": "",
+      "sample_image_page_url": "",
       "repo": "bananahub-ai/bananahub-skill",
       "repo_url": "https://github.com/bananahub-ai/bananahub-skill",
       "branch": "main",
@@ -773,8 +624,8 @@
       "primary_cmd": "/bananahub use background-replace-edit",
       "install_required": false,
       "usage_stats_url": "https://worker.bananahub.ai/api/usage-stats?repo=bananahub-ai%2Fbananahub-skill&template_id=background-replace-edit",
-      "created": "2026-04-29",
-      "updated": "2026-05-16",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
       "pinned": false,
       "pinned_rank": null,
       "featured": false,
@@ -1501,11 +1352,11 @@
       "id": "info-diagram",
       "type": "prompt",
       "title": "信息图一页卡",
-      "title_en": "Practical Infographic One-Pager",
+      "title_en": "信息图一页卡",
       "author": "bananahub",
       "license": "CC-BY-4.0",
-      "version": "1.1.0",
-      "profile": "diagram",
+      "version": "1.0.0",
+      "profile": "general",
       "tags": [
         "信息图",
         "一页图",
@@ -1515,105 +1366,20 @@
         "diagram",
         "one-pager"
       ],
-      "models": [
-        {
-          "name": "gemini-3-pro-image-preview",
-          "tested": false,
-          "quality": "best"
-        },
-        {
-          "name": "gemini-3.1-flash-image-preview",
-          "tested": false,
-          "quality": "good"
-        },
-        {
-          "name": "gpt-image-2",
-          "tested": true,
-          "quality": "best"
-        }
-      ],
-      "providers": [
-        {
-          "id": "google-ai-studio",
-          "family": "gemini-image",
-          "models": [
-            {
-              "id": "gemini-3-pro-image-preview",
-              "aliases": [
-                "nano-banana-pro"
-              ],
-              "quality": "best",
-              "prompt_variant": "gemini"
-            },
-            {
-              "id": "gemini-3.1-flash-image-preview",
-              "aliases": [
-                "nano-banana-2"
-              ],
-              "quality": "good",
-              "prompt_variant": "gemini"
-            }
-          ]
-        },
-        {
-          "id": "openai",
-          "family": "gpt-image",
-          "models": [
-            {
-              "id": "gpt-image-2",
-              "quality": "best",
-              "prompt_variant": "gpt-image"
-            },
-            {
-              "id": "gpt-image-1",
-              "quality": "ok",
-              "prompt_variant": "gpt-image"
-            }
-          ]
-        }
-      ],
-      "capabilities": {
-        "generation": true,
-        "edit": false,
-        "mask_edit": false
-      },
-      "prompt_variants": {
-        "default": "base",
-        "gemini": "prompt-gemini"
-      },
-      "recommended_provider": "openai",
-      "recommended_model": "gpt-image-2",
-      "model_priority": 0,
-      "schema_version": 2,
+      "models": [],
+      "providers": [],
+      "capabilities": {},
+      "prompt_variants": {},
+      "recommended_provider": "",
+      "recommended_model": "",
+      "model_priority": 99,
+      "schema_version": 1,
       "aspect": "4:3",
       "difficulty": "beginner",
-      "description": "生成稳定、实用的信息图一页卡。适合流程说明、概念拆解、对比图、时间线和教程摘要。目标不是炫技，而是让读者 10 秒内看懂结构。",
-      "samples": [
-        {
-          "file": "samples/sample-3.1-flash-01.png",
-          "provider": "google-ai-studio",
-          "model": "gemini-3.1-flash-image-preview",
-          "prompt_variant": "gemini",
-          "prompt": "Create a tall infographic titled \\\"How Coffee Is Made: Bean to Cup\\\". Use exactly five stacked steps with these labels: \\\"Harvest\\\", \\\"Roast\\\", \\\"Grind\\\", \\\"Brew\\\", \\\"Serve\\\". Use warm coffee colors, simple icons, rounded cards, and clear arrows. Keep the layout readable and do not add extra steps.",
-          "aspect": "4:3",
-          "size": "",
-          "image": "https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/info-diagram/samples/sample-3.1-flash-01.png",
-          "page_url": "https://github.com/bananahub-ai/bananahub-skill/blob/main/references/templates/info-diagram/samples/sample-3.1-flash-01.png"
-        },
-        {
-          "file": "samples/sample-gpt-image-2-01.png",
-          "provider": "chatgpt-compatible",
-          "model": "gpt-image-2",
-          "prompt_variant": "gpt-image",
-          "prompt": "Clean infographic card. Four rounded boxes left to right with arrows. Only text: \\\"Plan\\\", \\\"Build\\\", \\\"Test\\\", \\\"Ship\\\". Off-white background, teal and gold accents, simple icons, large readable labels. No other text, no watermark.",
-          "aspect": "4:3",
-          "size": "",
-          "image": "https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/info-diagram/samples/sample-gpt-image-2-01.png",
-          "page_url": "https://github.com/bananahub-ai/bananahub-skill/blob/main/references/templates/info-diagram/samples/sample-gpt-image-2-01.png"
-        }
-      ],
-      "sample_image": "https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/info-diagram/samples/sample-3.1-flash-01.png",
-      "sample_image_page_url": "https://github.com/bananahub-ai/bananahub-skill/blob/main/references/templates/info-diagram/samples/sample-3.1-flash-01.png",
+      "description": "把{{topic}}画成一张读者能一眼看懂的信息图。图上只写{{labels}}，关系与顺序遵循“{{relationships}}”。流程用箭头表示先后，对比项并排放置。",
+      "samples": [],
+      "sample_image": "",
+      "sample_image_page_url": "",
       "repo": "bananahub-ai/bananahub-skill",
       "repo_url": "https://github.com/bananahub-ai/bananahub-skill",
       "branch": "main",
@@ -1630,8 +1396,8 @@
       "primary_cmd": "/bananahub use info-diagram",
       "install_required": false,
       "usage_stats_url": "https://worker.bananahub.ai/api/usage-stats?repo=bananahub-ai%2Fbananahub-skill&template_id=info-diagram",
-      "created": "2026-03-24",
-      "updated": "2026-05-17",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
       "pinned": false,
       "pinned_rank": null,
       "featured": false,
@@ -1786,11 +1552,11 @@
       "id": "product-white-bg",
       "type": "prompt",
       "title": "电商白底产品图",
-      "title_en": "E-commerce Product Clean Shot",
+      "title_en": "电商白底产品图",
       "author": "bananahub",
       "license": "CC-BY-4.0",
-      "version": "1.1.0",
-      "profile": "product",
+      "version": "1.0.0",
+      "profile": "general",
       "tags": [
         "产品图",
         "电商",
@@ -1800,105 +1566,20 @@
         "ecommerce",
         "product"
       ],
-      "models": [
-        {
-          "name": "gemini-3-pro-image-preview",
-          "tested": false,
-          "quality": "best"
-        },
-        {
-          "name": "gemini-3.1-flash-image-preview",
-          "tested": false,
-          "quality": "good"
-        },
-        {
-          "name": "gpt-image-2",
-          "tested": true,
-          "quality": "best"
-        }
-      ],
-      "providers": [
-        {
-          "id": "google-ai-studio",
-          "family": "gemini-image",
-          "models": [
-            {
-              "id": "gemini-3-pro-image-preview",
-              "aliases": [
-                "nano-banana-pro"
-              ],
-              "quality": "best",
-              "prompt_variant": "gemini"
-            },
-            {
-              "id": "gemini-3.1-flash-image-preview",
-              "aliases": [
-                "nano-banana-2"
-              ],
-              "quality": "good",
-              "prompt_variant": "gemini"
-            }
-          ]
-        },
-        {
-          "id": "openai",
-          "family": "gpt-image",
-          "models": [
-            {
-              "id": "gpt-image-2",
-              "quality": "best",
-              "prompt_variant": "gpt-image"
-            },
-            {
-              "id": "gpt-image-1",
-              "quality": "ok",
-              "prompt_variant": "gpt-image"
-            }
-          ]
-        }
-      ],
-      "capabilities": {
-        "generation": true,
-        "edit": true,
-        "mask_edit": false
-      },
-      "prompt_variants": {
-        "default": "base",
-        "gemini": "prompt-gemini"
-      },
-      "recommended_provider": "openai",
-      "recommended_model": "gpt-image-2",
-      "model_priority": 0,
-      "schema_version": 2,
+      "models": [],
+      "providers": [],
+      "capabilities": {},
+      "prompt_variants": {},
+      "recommended_provider": "",
+      "recommended_model": "",
+      "model_priority": 99,
+      "schema_version": 1,
       "aspect": "1:1",
       "difficulty": "beginner",
-      "description": "生成电商平台常用的白底产品图。重点是主体干净、材质可信、边缘完整、投影自然，适合主图、目录图、详情页首屏和内部选品物料。",
-      "samples": [
-        {
-          "file": "samples/sample-3.1-flash-01.png",
-          "provider": "google-ai-studio",
-          "model": "gemini-3.1-flash-image-preview",
-          "prompt_variant": "gemini",
-          "prompt": "Create a clean studio catalog product image of black over-ear headphones. Show the product centered on a pure white background with a small natural contact shadow. Use soft studio lighting, crisp edges, accurate matte and leather material texture, and realistic scale. No props, people, badges, watermarks, or extra text.",
-          "aspect": "1:1",
-          "size": "",
-          "image": "https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/product-white-bg/samples/sample-3.1-flash-01.png",
-          "page_url": "https://github.com/bananahub-ai/bananahub-skill/blob/main/references/templates/product-white-bg/samples/sample-3.1-flash-01.png"
-        },
-        {
-          "file": "samples/sample-gpt-image-2-01.png",
-          "provider": "chatgpt-compatible",
-          "model": "gpt-image-2",
-          "prompt_variant": "gpt-image",
-          "prompt": "Create a commercial white-background product shot of a matte black wireless earbud charging case with subtle logo embossing. Composition: front three-quarter hero angle, centered, product fills most of the frame, no cropped edges. Background: pure white with one small realistic contact shadow. Lighting: soft three-point studio lighting with a diffused key light and gentle rim light. Render accurate material texture, crisp seams, clean edges, and realistic scale. Do not add props, people, marketing badges, paragraphs, fake logos, watermarks, duplicated parts, or extra objects.",
-          "aspect": "1:1",
-          "size": "",
-          "image": "https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/product-white-bg/samples/sample-gpt-image-2-01.png",
-          "page_url": "https://github.com/bananahub-ai/bananahub-skill/blob/main/references/templates/product-white-bg/samples/sample-gpt-image-2-01.png"
-        }
-      ],
-      "sample_image": "https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/product-white-bg/samples/sample-3.1-flash-01.png",
-      "sample_image_page_url": "https://github.com/bananahub-ai/bananahub-skill/blob/main/references/templates/product-white-bg/samples/sample-3.1-flash-01.png",
+      "description": "在纯白背景上完整展示{{product}}。用柔和侧光表现材质，保留自然的接触阴影。若有原图，保持商品的角度、颜色、包装文字与标志。画面只出现商品本身。",
+      "samples": [],
+      "sample_image": "",
+      "sample_image_page_url": "",
       "repo": "bananahub-ai/bananahub-skill",
       "repo_url": "https://github.com/bananahub-ai/bananahub-skill",
       "branch": "main",
@@ -1915,8 +1596,8 @@
       "primary_cmd": "/bananahub use product-white-bg",
       "install_required": false,
       "usage_stats_url": "https://worker.bananahub.ai/api/usage-stats?repo=bananahub-ai%2Fbananahub-skill&template_id=product-white-bg",
-      "created": "2026-03-24",
-      "updated": "2026-05-17",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
       "pinned": false,
       "pinned_rank": null,
       "featured": false,
@@ -2080,11 +1761,11 @@
       "id": "repo-explainer-diagram",
       "type": "workflow",
       "title": "代码库讲解图",
-      "title_en": "Repository Explainer Diagram",
+      "title_en": "代码库讲解图",
       "author": "bananahub",
       "license": "CC-BY-4.0",
-      "version": "1.1.0",
-      "profile": "diagram",
+      "version": "1.0.0",
+      "profile": "general",
       "tags": [
         "代码库",
         "项目结构",
@@ -2095,105 +1776,20 @@
         "architecture",
         "explainer"
       ],
-      "models": [
-        {
-          "name": "gpt-image-2",
-          "tested": true,
-          "quality": "best"
-        },
-        {
-          "name": "gemini-3-pro-image-preview",
-          "tested": false,
-          "quality": "good"
-        },
-        {
-          "name": "gemini-3.1-flash-image-preview",
-          "tested": false,
-          "quality": "good"
-        }
-      ],
-      "providers": [
-        {
-          "id": "openai",
-          "family": "gpt-image",
-          "models": [
-            {
-              "id": "gpt-image-2",
-              "quality": "best",
-              "prompt_variant": "gpt-image"
-            },
-            {
-              "id": "gpt-image-1",
-              "quality": "ok",
-              "prompt_variant": "gpt-image"
-            }
-          ]
-        },
-        {
-          "id": "google-ai-studio",
-          "family": "gemini-image",
-          "models": [
-            {
-              "id": "gemini-3-pro-image-preview",
-              "aliases": [
-                "nano-banana-pro"
-              ],
-              "quality": "good",
-              "prompt_variant": "gemini"
-            },
-            {
-              "id": "gemini-3.1-flash-image-preview",
-              "aliases": [
-                "nano-banana-2"
-              ],
-              "quality": "good",
-              "prompt_variant": "gemini"
-            }
-          ]
-        }
-      ],
-      "capabilities": {
-        "generation": true,
-        "edit": false,
-        "mask_edit": false
-      },
-      "prompt_variants": {
-        "default": "base",
-        "gemini": "prompt-gemini"
-      },
-      "recommended_provider": "openai",
-      "recommended_model": "gpt-image-2",
-      "model_priority": 0,
-      "schema_version": 2,
+      "models": [],
+      "providers": [],
+      "capabilities": {},
+      "prompt_variants": {},
+      "recommended_provider": "",
+      "recommended_model": "",
+      "model_priority": 99,
+      "schema_version": 1,
       "aspect": "4:3",
-      "difficulty": "intermediate",
-      "description": "Turn real repository context into one clear visual: project map, architecture diagram, request flow, setup flow, or contributor onboarding card. Accuracy beats decoration.",
-      "samples": [
-        {
-          "file": "samples/sample-3-pro-02.png",
-          "provider": "google-ai-studio",
-          "model": "gemini-3-pro-image-preview",
-          "prompt_variant": "gemini",
-          "prompt": "Create a clean repository workflow diagram titled \\\"Nano Banana Template Flow\\\". Use a top-to-bottom flow with the exact labels \\\"User Request\\\", \\\"Prompt Optimization\\\", \\\"Profile Match\\\", \\\"Template Suggestion\\\", and \\\"Generate or Edit\\\". Use simple connectors, high contrast, restrained teal and gold colors, and no extra paragraphs.",
-          "aspect": "4:3",
-          "size": "",
-          "image": "https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/repo-explainer-diagram/samples/sample-3-pro-02.png",
-          "page_url": "https://github.com/bananahub-ai/bananahub-skill/blob/main/references/templates/repo-explainer-diagram/samples/sample-3-pro-02.png"
-        },
-        {
-          "file": "samples/sample-gpt-image-2-01.png",
-          "provider": "chatgpt-compatible",
-          "model": "gpt-image-2",
-          "prompt_variant": "gpt-image",
-          "prompt": "Create a clean repository explainer diagram titled \\\"BananaHub Request Flow\\\". Use a left-to-right flow with only these exact labels: \\\"User Request\\\", \\\"Template\\\", \\\"Provider\\\", \\\"Image Output\\\". Show simple connectors and a modern product-doc diagram style with warm off-white background, high contrast dark text, restrained teal and banana-gold accents, generous spacing. Do not invent modules, paragraphs, extra labels, fake numbers, fake UI screenshots, watermarks, API keys, or clutter. Keep all visible text exactly spelled and readable.",
-          "aspect": "4:3",
-          "size": "",
-          "image": "https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/repo-explainer-diagram/samples/sample-gpt-image-2-01.png",
-          "page_url": "https://github.com/bananahub-ai/bananahub-skill/blob/main/references/templates/repo-explainer-diagram/samples/sample-gpt-image-2-01.png"
-        }
-      ],
-      "sample_image": "https://raw.githubusercontent.com/bananahub-ai/bananahub-skill/main/references/templates/repo-explainer-diagram/samples/sample-3-pro-02.png",
-      "sample_image_page_url": "https://github.com/bananahub-ai/bananahub-skill/blob/main/references/templates/repo-explainer-diagram/samples/sample-3-pro-02.png",
+      "difficulty": "beginner",
+      "description": "1. 从仓库说明和入口代码提取{{goal}}的模块与调用方向。若只收到项目名，先取得源码或经确认的结构摘要。排除凭据、私有地址和无关实现。 2. 用已核实的模块名与关系构图。需要严格拓扑时优先使用图表代码或 SVG。 3. 检查图中每条边和标签的来源。用户接受后可按指定改动继续编辑。",
+      "samples": [],
+      "sample_image": "",
+      "sample_image_page_url": "",
       "repo": "bananahub-ai/bananahub-skill",
       "repo_url": "https://github.com/bananahub-ai/bananahub-skill",
       "branch": "main",
@@ -2210,8 +1806,8 @@
       "primary_cmd": "/bananahub use repo-explainer-diagram",
       "install_required": false,
       "usage_stats_url": "https://worker.bananahub.ai/api/usage-stats?repo=bananahub-ai%2Fbananahub-skill&template_id=repo-explainer-diagram",
-      "created": "2026-03-31",
-      "updated": "2026-05-17",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
       "pinned": false,
       "pinned_rank": null,
       "featured": false,
