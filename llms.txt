@@ -51,4 +51,4 @@ Ecosystem links:
 - Template format spec: https://github.com/bananahub-ai/bananahub-skill/blob/main/references/template-format-spec.md
 
 Current catalog summary: 17 templates total, 5 bundled, 12 remote, 15 curated, 2 discovered, 0 pinned, 0 featured.
-Generated: 2027-01-01T14:28:00.888Z
+Generated: 2027-01-02T12:58:37.734Z
